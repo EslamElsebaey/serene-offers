@@ -137,6 +137,7 @@ button {
   font-size: 14.5px;
   transition: 0.3s;
   min-height: 44px;
+  direction: ltr;
 }
 .topbar.scrolled .call-btn {
   color: var(--teal);
@@ -409,15 +410,18 @@ button {
   }
   .chip-2 {
     inset-inline-end: 10px;
+    bottom: 0;
   }
   .hero-stats {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 10px;
+    padding-top: 0;
   }
   .hero-stats div {
     padding-inline-end: 12px;
     margin-inline-end: 0;
+    border: none;
   }
   .hero-stats b {
     font-size: 26px;
@@ -503,6 +507,12 @@ section {
 .sec-head h2 em {
   font-style: normal;
   color: var(--gold);
+}
+
+@media screen and (max-width:768px) {
+  .sec-head{
+     margin-bottom: 25px;
+  }
 }
 
 /* filters */
@@ -647,6 +657,7 @@ section {
 }
 .offer.featured .f-body {
   padding: 36px;
+  padding-top: 65px;
   display: flex;
   flex-direction: column;
   flex: 1.1;
@@ -738,6 +749,9 @@ section {
   }
   section {
     padding: 70px 0 20px;
+  }
+  .offer.featured .f-body{
+    padding-inline: 20px;
   }
 }
 /* ---------- rewards ---------- */
@@ -1183,7 +1197,7 @@ section {
     grid-template-columns: 1fr;
   }
   .visit-card {
-    padding: 32px 26px;
+    padding: 32px 20px;
   }
 }
 
@@ -1206,6 +1220,9 @@ section {
 @media (max-width: 620px) {
   .final-logo {
     height: 88px;
+  }
+  .final{
+    padding-inline: 20px;
   }
 }
 .final h2 {
@@ -1253,7 +1270,7 @@ footer.site {
 }
 footer.site .credit {
   margin-top: 16px;
-  font-size: 12.5px;
+  font-size: 14px;
 }
 
 /* ---------- sticky cta ---------- */
