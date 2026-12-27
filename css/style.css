@@ -308,7 +308,6 @@ button {
 .hero-stats {
   display: flex;
   gap: 0;
-  border-top: 1px solid rgba(243, 234, 217, 0.18);
   padding: 24px 0 8px;
   flex-wrap: wrap;
 }
